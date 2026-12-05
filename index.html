@@ -878,72 +878,72 @@
     };
 
     const EVENT_GIF_MAP = {
-      sagan: 'Sagan.gif',
-      mehendi: 'Mehndi.gif',
-      gharoli: 'Gharoli.gif',
-      haldi: 'Haldi.gif',
+      sagan: 'sagan.gif',
+      mehendi: 'mehendi.gif',
+      gharoli: 'gharoli.gif',
+      haldi: 'haldi.gif',
       sehrabandi: 'sehrabandi.gif',
-      baraat: 'Baarat.gif',
-      anandkaraj: 'Anandkaraj.gif',
-      reception: 'Reception.gif'
+      baraat: 'baraat.gif',
+      anandkaraj: 'anandkaraj.gif',
+      reception: 'reception.gif'
     };
 
     // Exact 8 Functions, Dates, Timings, Matching GIF Filenames & Repo MP3 Filenames
     const DEFAULT_EVENTS = [
       {
-        id: 'sagan', schemaVersion: 7, day: 'day1',
+        id: 'sagan', schemaVersion: 8, day: 'day1',
         title: 'Sagan & Engagement',
         gurmukhi: 'ਸ਼ਗਨ ਅਤੇ ਮੰਗਣੀ ਸਮਾਰੋਹ',
         date: 'Saturday, 3rd April 2027',
         time: '1:00 PM',
         venue: 'Celebration Venue, NCR',
         dress: 'Pastel Gold, Rose & Royal Formals',
-        imgUrl: 'Sagan.gif',
-        audioFile: 'Sagan.mp3',
+        imgUrl: 'sagan.gif',
+        audioFile: 'sagan.mp3',
         particle: 'rose',
         desc: 'Auspicious Tilak & Shagun blessings from both families, ring exchange ceremony, and celebratory afternoon lunch.'
       },
       {
-        id: 'mehendi', schemaVersion: 7, day: 'day1',
+        id: 'mehendi', schemaVersion: 8, day: 'day1',
         title: 'Mehndi & Ladies Sangeet',
         gurmukhi: 'ਮਹਿੰਦੀ ਅਤੇ ਲੇਡੀਜ਼ ਸੰਗੀਤ',
         date: 'Saturday, 3rd April 2027',
         time: '7:00 PM',
         venue: 'Grand Courtyard & Ballroom',
         dress: 'Mehndi Green, Mustard & Festive Jewel Tones',
-        imgUrl: 'Mehndi.gif',
-        audioFile: 'Mehndi.mp3',
+        imgUrl: 'mehendi.gif',
+        audioFile: 'mehendi.mp3',
         particle: 'emerald',
         desc: 'Bridal henna artistry, dholki folk songs, family dance performances, and festive evening celebrations.'
       },
       {
-        id: 'gharoli', schemaVersion: 7, day: 'day1',
+        id: 'gharoli', schemaVersion: 8, day: 'day1',
         title: 'Gharoli',
         gurmukhi: 'ਘੜੋਲੀ ਦੀ ਰਸਮ',
         date: 'Saturday, 3rd April 2027',
         time: '9:00 PM',
         venue: 'Courtyard Mandap & Porch',
         dress: 'Vibrant Punjabi Suits & Festive Silk',
-        imgUrl: 'Gharoli.gif',
-        audioFile: 'Gharoli.mp3',
+        imgUrl: 'gharoli.gif',
+        audioFile: 'gharoli.mp3',
         particle: 'sparkle',
         desc: 'Traditional sacred earthen pot ritual illuminated with glowing diyas, folk songs, and joyful family blessings.'
       },
       {
-        id: 'haldi', schemaVersion: 7, day: 'day2',
+        id: 'haldi', schemaVersion: 8, day: 'day2',
         title: 'Haldi & Vatna',
         gurmukhi: 'ਹਲਦੀ ਅਤੇ ਵਟਣਾ',
         date: 'Sunday, 4th April 2027',
         time: '7:00 AM',
         venue: 'Celebration Lawns',
         dress: 'Sunshine Yellow & Ivory',
-        imgUrl: 'Haldi.gif',
-        audioFile: 'Haldi.mp3',
+        imgUrl: 'haldi.gif',
+        audioFile: 'haldi.mp3',
         particle: 'marigold',
         desc: 'Morning turmeric paste blessing at sunrise with marigold flower showers and traditional breakfast.'
       },
       {
-        id: 'sehrabandi', schemaVersion: 7, day: 'day2',
+        id: 'sehrabandi', schemaVersion: 8, day: 'day2',
         title: 'Sehrabandi & Gurchari',
         gurmukhi: 'ਸਿਹਰਾਬੰਦੀ ਅਤੇ ਘੋੜਚੜ੍ਹੀ',
         date: 'Sunday, 4th April 2027',
@@ -951,46 +951,46 @@
         venue: 'Groom Residence / Hotel Porch',
         dress: 'Royal Turbans, Safas & Festive Silk',
         imgUrl: 'sehrabandi.gif',
-        audioFile: 'Sehrabandi.mp3',
+        audioFile: 'sehrabandi.mp3',
         particle: 'sparkle',
         desc: 'Tying of the groom’s sehra and kalgi by family elders, followed by the traditional decorated mare mounting ceremony.'
       },
       {
-        id: 'baraat', schemaVersion: 7, day: 'day2',
+        id: 'baraat', schemaVersion: 8, day: 'day2',
         title: 'Baraat',
         gurmukhi: 'ਸ਼ਾਹੀ ਬਰਾਤ ਅਤੇ ਮਿਲਣੀ',
         date: 'Sunday, 4th April 2027',
         time: '11:00 AM',
         venue: 'Gurudwara Sahib Entrance',
         dress: 'Traditional Punjabi Formals (Head Covered)',
-        imgUrl: 'Baarat.gif',
-        audioFile: 'Baarat.mp3',
+        imgUrl: 'baraat.gif',
+        audioFile: 'baraat.mp3',
         particle: 'confetti',
         desc: 'Joyous dhol-led wedding procession arriving at the Gurudwara Sahib, followed by warm Milni garlands.'
       },
       {
-        id: 'anandkaraj', schemaVersion: 7, day: 'day2',
+        id: 'anandkaraj', schemaVersion: 8, day: 'day2',
         title: 'Anand Karaj',
         gurmukhi: 'ਆਨੰਦ ਕਾਰਜ ਅਤੇ ਗੁਰੂ ਕਾ ਲੰਗਰ',
         date: 'Sunday, 4th April 2027',
         time: '1:00 PM',
         venue: 'Sri Guru Singh Sabha Gurudwara Sahib',
         dress: 'Modest Traditional Ethnic (Head Covered)',
-        imgUrl: 'Anandkaraj.gif',
-        audioFile: 'Anand karaj.mp3',
+        imgUrl: 'anandkaraj.gif',
+        audioFile: 'anandkaraj.mp3',
         particle: 'rose',
         desc: 'Sacred Ardas and four Laavan hymns around Sri Guru Granth Sahib Ji, followed by Guru Ka Langar.'
       },
       {
-        id: 'reception', schemaVersion: 7, day: 'day2',
+        id: 'reception', schemaVersion: 8, day: 'day2',
         title: 'Reception',
         gurmukhi: 'ਸ਼ਾਹੀ ਰਿਸੈਪਸ਼ਨ ਸਮਾਰੋਹ',
         date: 'Sunday, 4th April 2027',
         time: '8:00 PM',
         venue: 'The Imperial Banquet, NCR',
         dress: 'Crimson, Black-Tie & Evening Couture',
-        imgUrl: 'Reception.gif',
-        audioFile: 'Reception.mp3',
+        imgUrl: 'reception.gif',
+        audioFile: 'reception.mp3',
         particle: 'star',
         desc: 'Starlit evening welcome of the newlyweds, couple dance, live music, gourmet dinner, and celebratory toasts.'
       }
@@ -1001,14 +1001,20 @@
         const mappedGif = EVENT_GIF_MAP[ev.id];
         let nextImg = (ev.imgUrl || '').trim();
         if (!nextImg) {
-          nextImg = mappedGif || 'Anandkaraj.gif';
+          nextImg = mappedGif || 'anandkaraj.gif';
         } else if (!/^https?:\/\//i.test(nextImg) && !nextImg.startsWith('data:')) {
-          nextImg = nextImg.replace(/\.png$/i, '.gif');
-          if (ev.id === 'sehrabandi' && (nextImg.toLowerCase() === 'ghudchadi.gif' || nextImg.toLowerCase() === 'sehrabandi.gif')) {
+          nextImg = nextImg.replace(/\.png$/i, '.gif').toLowerCase();
+          if (ev.id === 'sehrabandi' && nextImg === 'ghudchadi.gif') {
             nextImg = 'sehrabandi.gif';
           }
         }
-        return { ...ev, imgUrl: nextImg, schemaVersion: 7 };
+        let nextAudio = (ev.audioFile || '').trim();
+        if (!nextAudio) {
+          nextAudio = `${ev.id}.mp3`;
+        } else if (!/^https?:\/\//i.test(nextAudio) && !nextAudio.startsWith('data:')) {
+          nextAudio = nextAudio.toLowerCase().replace(/\s+/g, '');
+        }
+        return { ...ev, imgUrl: nextImg, audioFile: nextAudio, schemaVersion: 8 };
       });
     }
 
@@ -1052,7 +1058,7 @@
         return s;
       })(),
       events: (() => {
-        const saved = JSON.parse(localStorage.getItem('bg27_events_v7') || localStorage.getItem('bg27_events_v5') || 'null');
+        const saved = JSON.parse(localStorage.getItem('bg27_events_v8') || localStorage.getItem('bg27_events_v5') || 'null');
         if (Array.isArray(saved) && saved.length === 8 && saved.some(e => e.id === 'gharoli')) {
           return normalizeEventsToGif(saved);
         }
@@ -1108,7 +1114,7 @@
             }
             if (Array.isArray(data.venues) && data.venues.length) state.venues = data.venues;
             localStorage.setItem('bg27_settings_v5', JSON.stringify(state.settings));
-            localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
+            localStorage.setItem('bg27_events_v8', JSON.stringify(state.events));
             localStorage.setItem('bg27_venues', JSON.stringify(state.venues));
             applyAllContent();
           }
@@ -1628,7 +1634,7 @@
 
     // ==================== 4. FULL-BLEED ANIMATED CEREMONY REEL (ALL 8 FUNCTIONS) ====================
     function getStrictEventImage(ev) {
-      const fallbackGif = EVENT_GIF_MAP[ev.id] || 'Anandkaraj.gif';
+      const fallbackGif = EVENT_GIF_MAP[ev.id] || 'anandkaraj.gif';
       if (ev.imgUrl && ev.imgUrl.trim()) {
         const val = ev.imgUrl.trim();
         if (!/^https?:\/\//i.test(val) && !val.startsWith('data:')) {
@@ -2214,7 +2220,7 @@
             <div><label class="text-[11px] text-gold-light">Venue</label><input data-ev-idx="${i}" data-ev-key="venue" value="${ev.venue}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
             <div><label class="text-[11px] text-gold-light">Dress Code</label><input data-ev-idx="${i}" data-ev-key="dress" value="${ev.dress}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
             <div><label class="text-[11px] text-gold-light">Day</label><select data-ev-idx="${i}" data-ev-key="day" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-cosmos text-white"><option value="day1" ${ev.day === 'day1' ? 'selected' : ''}>3rd April</option><option value="day2" ${ev.day === 'day2' ? 'selected' : ''}>4th April</option></select></div>
-            <div class="sm:col-span-2"><label class="text-[11px] text-gold-light">Repo GIF Filename (e.g. Sagan.gif)</label><input data-ev-idx="${i}" data-ev-key="imgUrl" value="${ev.imgUrl || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
+            <div class="sm:col-span-2"><label class="text-[11px] text-gold-light">Repo GIF Filename (e.g. sagan.gif)</label><input data-ev-idx="${i}" data-ev-key="imgUrl" value="${ev.imgUrl || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
             <div><label class="text-[11px] text-gold-light">Repo MP3 Filename</label><input data-ev-idx="${i}" data-ev-key="audioFile" value="${ev.audioFile || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
             <div class="sm:col-span-3"><label class="text-[11px] text-gold-light">Description</label><input data-ev-idx="${i}" data-ev-key="desc" value="${ev.desc}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
           </div>
@@ -2225,7 +2231,7 @@
     function resetDefaultSchedule() {
       if (!confirm('Reset all 8 functions back to your exact April 3 & April 4 schedule, image filenames, and MP3 filenames?')) return;
       state.events = JSON.parse(JSON.stringify(DEFAULT_EVENTS));
-      localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
+      localStorage.setItem('bg27_events_v8', JSON.stringify(state.events));
       renderAdminEventsEditor();
       applyAllContent();
     }
@@ -2275,11 +2281,11 @@
         adminPin: document.getElementById('cfg-admin-pin').value.trim() || '5238'
       };
 
-      document.querySelectorAll('[data-ev-idx]').forEach(el => { const i = Number(el.dataset.evIdx); if (state.events[i]) { state.events[i][el.dataset.evKey] = el.value; state.events[i].schemaVersion = 7; } });
+      document.querySelectorAll('[data-ev-idx]').forEach(el => { const i = Number(el.dataset.evIdx); if (state.events[i]) { state.events[i][el.dataset.evKey] = el.value; state.events[i].schemaVersion = 8; } });
       document.querySelectorAll('[data-vn-idx]').forEach(el => { const i = Number(el.dataset.vnIdx); if (state.venues[i]) state.venues[i][el.dataset.vnKey] = el.value; });
 
       localStorage.setItem('bg27_settings_v5', JSON.stringify(state.settings));
-      localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
+      localStorage.setItem('bg27_events_v8', JSON.stringify(state.events));
       localStorage.setItem('bg27_venues', JSON.stringify(state.venues));
       applyAllContent();
 
