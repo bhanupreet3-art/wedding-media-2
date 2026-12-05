@@ -399,7 +399,7 @@
           <div class="absolute inset-[-12px] rounded-full border border-dashed border-gold/80 animate-spin-slow"></div>
           <div class="absolute inset-[-22px] rounded-full border border-purple-400/30 animate-spin-slow" style="animation-direction:reverse;"></div>
           <div class="couple-medallion w-full h-full">
-            <img id="hero-couple-img" src="270000.jpg" alt="Bhanupreet & Garvita" onerror="this.onerror=null; this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=BhanuGarvita';" />
+            <img id="hero-couple-img" src="270000.gif" alt="Bhanupreet & Garvita" onerror="this.onerror=null; this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=BhanuGarvita';" />
           </div>
         </div>
 
@@ -760,7 +760,7 @@
         <div class="glass-hud rounded-3xl p-6 space-y-4">
           <h3 class="font-display text-lg font-bold text-gold-light">Couple Image, Invite Text &amp; FotoOwl Links</h3>
           <div class="bg-white/5 p-4 rounded-2xl border border-gold/30 flex flex-col sm:flex-row items-center gap-4">
-            <img id="admin-couple-preview" src="270000.jpg" class="w-20 h-20 rounded-full object-cover border-2 border-gold bg-white shrink-0" />
+            <img id="admin-couple-preview" src="270000.gif" class="w-20 h-20 rounded-full object-cover border-2 border-gold bg-white shrink-0" />
             <div class="flex-1 space-y-2 w-full text-xs">
               <div class="font-bold text-gold-light">Main Circular Couple Image</div>
               <div class="flex flex-wrap gap-2">
@@ -878,14 +878,26 @@
     };
 
     const EVENT_GIF_MAP = {
-      sagan: 'sagan.gif',
-      mehendi: 'mehendi.gif',
-      gharoli: 'gharoli.gif',
-      haldi: 'haldi.gif',
+      sagan: 'Sagan.gif',
+      mehendi: 'Mehndi.gif',
+      gharoli: 'Gharoli.gif',
+      haldi: 'Haldi.gif',
       sehrabandi: 'sehrabandi.gif',
-      baraat: 'baraat.gif',
-      anandkaraj: 'anandkaraj.gif',
-      reception: 'reception.gif'
+      baraat: 'Baarat.gif',
+      anandkaraj: 'Anandkaraj.gif',
+      reception: 'Reception.gif'
+    };
+
+    const EVENT_AUDIO_MAP = {
+      main: 'main.mp3',
+      sagan: 'Sagan.mp3',
+      mehendi: 'Mehndi.mp3',
+      gharoli: 'Gharoli.mp3',
+      haldi: 'Haldi.mp3',
+      sehrabandi: 'Sehrabandi.mp3',
+      baraat: 'Baarat.mp3',
+      anandkaraj: 'Anand karaj.mp3',
+      reception: 'Reception.mp3'
     };
 
     // Exact 8 Functions, Dates, Timings, Matching GIF Filenames & Repo MP3 Filenames
@@ -898,8 +910,8 @@
         time: '1:00 PM',
         venue: 'Celebration Venue, NCR',
         dress: 'Pastel Gold, Rose & Royal Formals',
-        imgUrl: 'sagan.gif',
-        audioFile: 'sagan.mp3',
+        imgUrl: 'Sagan.gif',
+        audioFile: 'Sagan.mp3',
         particle: 'rose',
         desc: 'Auspicious Tilak & Shagun blessings from both families, ring exchange ceremony, and celebratory afternoon lunch.'
       },
@@ -911,8 +923,8 @@
         time: '7:00 PM',
         venue: 'Grand Courtyard & Ballroom',
         dress: 'Mehndi Green, Mustard & Festive Jewel Tones',
-        imgUrl: 'mehendi.gif',
-        audioFile: 'mehendi.mp3',
+        imgUrl: 'Mehndi.gif',
+        audioFile: 'Mehndi.mp3',
         particle: 'emerald',
         desc: 'Bridal henna artistry, dholki folk songs, family dance performances, and festive evening celebrations.'
       },
@@ -924,8 +936,8 @@
         time: '9:00 PM',
         venue: 'Courtyard Mandap & Porch',
         dress: 'Vibrant Punjabi Suits & Festive Silk',
-        imgUrl: 'gharoli.gif',
-        audioFile: 'gharoli.mp3',
+        imgUrl: 'Gharoli.gif',
+        audioFile: 'Gharoli.mp3',
         particle: 'sparkle',
         desc: 'Traditional sacred earthen pot ritual illuminated with glowing diyas, folk songs, and joyful family blessings.'
       },
@@ -937,8 +949,8 @@
         time: '7:00 AM',
         venue: 'Celebration Lawns',
         dress: 'Sunshine Yellow & Ivory',
-        imgUrl: 'haldi.gif',
-        audioFile: 'haldi.mp3',
+        imgUrl: 'Haldi.gif',
+        audioFile: 'Haldi.mp3',
         particle: 'marigold',
         desc: 'Morning turmeric paste blessing at sunrise with marigold flower showers and traditional breakfast.'
       },
@@ -951,7 +963,7 @@
         venue: 'Groom Residence / Hotel Porch',
         dress: 'Royal Turbans, Safas & Festive Silk',
         imgUrl: 'sehrabandi.gif',
-        audioFile: 'sehrabandi.mp3',
+        audioFile: 'Sehrabandi.mp3',
         particle: 'sparkle',
         desc: 'Tying of the groom’s sehra and kalgi by family elders, followed by the traditional decorated mare mounting ceremony.'
       },
@@ -963,8 +975,8 @@
         time: '11:00 AM',
         venue: 'Gurudwara Sahib Entrance',
         dress: 'Traditional Punjabi Formals (Head Covered)',
-        imgUrl: 'baraat.gif',
-        audioFile: 'baraat.mp3',
+        imgUrl: 'Baarat.gif',
+        audioFile: 'Baarat.mp3',
         particle: 'confetti',
         desc: 'Joyous dhol-led wedding procession arriving at the Gurudwara Sahib, followed by warm Milni garlands.'
       },
@@ -976,8 +988,8 @@
         time: '1:00 PM',
         venue: 'Sri Guru Singh Sabha Gurudwara Sahib',
         dress: 'Modest Traditional Ethnic (Head Covered)',
-        imgUrl: 'anandkaraj.gif',
-        audioFile: 'anandkaraj.mp3',
+        imgUrl: 'Anandkaraj.gif',
+        audioFile: 'Anand karaj.mp3',
         particle: 'rose',
         desc: 'Sacred Ardas and four Laavan hymns around Sri Guru Granth Sahib Ji, followed by Guru Ka Langar.'
       },
@@ -989,8 +1001,8 @@
         time: '8:00 PM',
         venue: 'The Imperial Banquet, NCR',
         dress: 'Crimson, Black-Tie & Evening Couture',
-        imgUrl: 'reception.gif',
-        audioFile: 'reception.mp3',
+        imgUrl: 'Reception.gif',
+        audioFile: 'Reception.mp3',
         particle: 'star',
         desc: 'Starlit evening welcome of the newlyweds, couple dance, live music, gourmet dinner, and celebratory toasts.'
       }
@@ -1001,19 +1013,16 @@
         const mappedGif = EVENT_GIF_MAP[ev.id];
         let nextImg = (ev.imgUrl || '').trim();
         if (!nextImg) {
-          nextImg = mappedGif || 'anandkaraj.gif';
+          nextImg = mappedGif || 'Anandkaraj.gif';
         } else if (!/^https?:\/\//i.test(nextImg) && !nextImg.startsWith('data:')) {
-          nextImg = nextImg.replace(/\.png$/i, '.gif').toLowerCase();
-          if (ev.id === 'sehrabandi' && nextImg === 'ghudchadi.gif') {
+          nextImg = nextImg.replace(/\.(png|jpg|jpeg|webp)$/i, '.gif');
+          if (ev.id === 'sehrabandi' && (nextImg.toLowerCase() === 'ghudchadi.gif' || nextImg.toLowerCase() === 'sehrabandi.gif')) {
             nextImg = 'sehrabandi.gif';
           }
         }
-        let nextAudio = (ev.audioFile || '').trim();
-        if (!nextAudio) {
-          nextAudio = `${ev.id}.mp3`;
-        } else if (!/^https?:\/\//i.test(nextAudio) && !nextAudio.startsWith('data:')) {
-          nextAudio = nextAudio.toLowerCase().replace(/\s+/g, '');
-        }
+        const nextAudio = (ev.audioFile && ev.audioFile.trim())
+          ? ev.audioFile.trim()
+          : (EVENT_AUDIO_MAP[ev.id] || '');
         return { ...ev, imgUrl: nextImg, audioFile: nextAudio, schemaVersion: 8 };
       });
     }
@@ -1030,7 +1039,7 @@
       hostsNames: 'Sardar Harjeet Singh & Sardarni Surinder Kaur, Harshdeep Singh & Family',
       datePill: '3rd & 4th April 2027',
       cityLabel: 'Delhi NCR',
-      coupleImg: '270000.jpg',
+      coupleImg: '270000.gif',
       etiquette: 'Anand Karaj Etiquette (4th April, 1:00 PM): All guests are requested to cover their heads with a rumala, scarf, or dupatta inside the Gurudwara Sahib Darbar Hall and remove footwear at the Joda Ghar.',
       travelGuide: '• IGI Airport (DEL T3/T1): ~30–40 mins via NH-48 / Dwarka Expressway to Gurugram venues.\n• New Delhi Railway Station (NDLS): ~45–55 mins by cab or Yellow/Rapid Metro.\n• Baraat & Gurudwara Shuttle: Complimentary AC coaches depart from the Guest Stay at 10:30 AM on 4th April.',
       hospDesc: 'Need help with airport pickup, hotel check-in, or elderly assistance? Reach our coordinators anytime:',
@@ -1303,8 +1312,8 @@
         setTimeout(() => window.spawnStarShowerBurst(), 260);
       }
 
-      // Start ceremony audio on user gesture
-      playMainMusic();
+      // Keep main.mp3 playing until user scrolls to first function (sagan)
+      if (!hasEnteredCeremonies) playMainMusic();
 
       // Dissolve cover after the star shower sweeps across the screen
       setTimeout(() => {
@@ -1459,7 +1468,7 @@
     }
 
     function beginCelestialExperience() {
-      playMainMusic();
+      if (!hasEnteredCeremonies) playMainMusic();
       document.getElementById('stage-invite')?.scrollIntoView({ behavior: 'smooth' });
     }
 
@@ -1507,26 +1516,73 @@
 
     // ==================== 3. REPO MP3 AUDIO ENGINE (SAME REPO AS IMAGES) ====================
     let isAudioPlaying = false;
+    let hasEnteredCeremonies = false;
 
     function resolveRepoAudioSrc(rawFileOrUrl) {
       let u = (rawFileOrUrl || '').trim();
       if (!u) return '';
-      // Convert GitHub blob/raw web URLs to direct raw stream if full URL pasted
       const ghBlob = u.match(/^https?:\/\/github\.com\/([^\/]+)\/([^\/]+)\/(?:blob|raw)\/(.+)$/i);
       if (ghBlob) return `https://raw.githubusercontent.com/${ghBlob[1]}/${ghBlob[2]}/${ghBlob[3]}`;
-      // If relative filename like "Anand karaj.mp3", encode spaces safely for browser fetch
       if (!/^https?:\/\//i.test(u)) {
         return encodeURI(u);
       }
       return u;
     }
 
+    function getAudioCandidates(evId, rawFile) {
+      const primary = (rawFile && rawFile.trim()) || EVENT_AUDIO_MAP[evId] || '';
+      const list = [];
+      if (primary) {
+        list.push(primary);
+        const lower = primary.toLowerCase();
+        if (lower !== primary) list.push(lower);
+        const cap = primary.charAt(0).toUpperCase() + primary.slice(1);
+        if (!list.includes(cap)) list.push(cap);
+      }
+      if (evId === 'baraat') {
+        ['Baarat.mp3', 'baraat.mp3', 'Baraat.mp3', 'baarat.mp3'].forEach(f => {
+          if (!list.includes(f)) list.push(f);
+        });
+      }
+      if (evId === 'mehendi') {
+        ['Mehndi.mp3', 'mehendi.mp3', 'Mehendi.mp3'].forEach(f => {
+          if (!list.includes(f)) list.push(f);
+        });
+      }
+      return list.map(resolveRepoAudioSrc).filter(Boolean);
+    }
+
+    function playSrcWithFallback(audioEl, candidates) {
+      if (!candidates.length) return;
+      let idx = 0;
+      const tryNext = () => {
+        if (idx >= candidates.length) {
+          isAudioPlaying = false;
+          updatePlayerUI();
+          return;
+        }
+        const candidateSrc = candidates[idx++];
+        audioEl.onerror = () => {
+          tryNext();
+        };
+        audioEl.setAttribute('data-current-src', candidateSrc);
+        audioEl.src = candidateSrc;
+        audioEl.load();
+        audioEl.play().then(() => {
+          isAudioPlaying = true;
+          updatePlayerUI();
+        }).catch(() => {
+          isAudioPlaying = false;
+          updatePlayerUI();
+        });
+      };
+      tryNext();
+    }
+
     function toggleMusicDrawer() {
       document.getElementById('music-drawer').classList.toggle('hidden');
       renderPlaylistPills();
     }
-
-    let hasEnteredCeremonies = false;
 
     function renderPlaylistPills() {
       const mainPill = `
@@ -1554,20 +1610,11 @@
       renderPlaylistPills();
 
       const audioEl = document.getElementById('repo-music-player');
-      const src = resolveRepoAudioSrc('main.mp3');
-      if (!src) return;
-      if (audioEl.getAttribute('data-current-src') === src && isAudioPlaying) return;
-      audioEl.setAttribute('data-current-src', src);
-      audioEl.src = src;
-      audioEl.load();
-      audioEl.play().then(() => {
-        isAudioPlaying = true;
-        updatePlayerUI();
-      }).catch(err => {
-        console.warn('Audio awaiting user interaction or file missing:', src, err);
-        isAudioPlaying = false;
-        updatePlayerUI();
-      });
+      const candidates = getAudioCandidates('main', 'main.mp3');
+      if (!candidates.length) return;
+      const current = audioEl.getAttribute('data-current-src');
+      if (candidates.includes(current) && isAudioPlaying) return;
+      playSrcWithFallback(audioEl, candidates);
     }
 
     function playEventRepoMusic(evId, manual = false) {
@@ -1583,25 +1630,16 @@
       const ev = state.events.find(e => e.id === evId) || state.events[0];
       const nowPlayingEl = document.getElementById('player-now-playing');
       const headerTrackEl = document.getElementById('header-track-name');
-      if (nowPlayingEl) nowPlayingEl.textContent = `${ev.title} (${ev.audioFile || 'Repo MP3'})`;
+      if (nowPlayingEl) nowPlayingEl.textContent = `${ev.title} (${ev.audioFile || EVENT_AUDIO_MAP[ev.id] || 'Repo MP3'})`;
       if (headerTrackEl) headerTrackEl.textContent = ev.title;
       renderPlaylistPills();
 
       const audioEl = document.getElementById('repo-music-player');
-      const src = resolveRepoAudioSrc(ev.audioFile);
-      if (!src) return;
-      if (audioEl.getAttribute('data-current-src') === src && isAudioPlaying) return;
-      audioEl.setAttribute('data-current-src', src);
-      audioEl.src = src;
-      audioEl.load();
-      audioEl.play().then(() => {
-        isAudioPlaying = true;
-        updatePlayerUI();
-      }).catch(err => {
-        console.warn('Audio awaiting user interaction or file missing:', src, err);
-        isAudioPlaying = false;
-        updatePlayerUI();
-      });
+      const candidates = getAudioCandidates(ev.id, ev.audioFile);
+      if (!candidates.length) return;
+      const current = audioEl.getAttribute('data-current-src');
+      if (candidates.includes(current) && isAudioPlaying) return;
+      playSrcWithFallback(audioEl, candidates);
     }
 
     function togglePlayPauseAudio() {
@@ -1614,7 +1652,7 @@
       } else {
         userPausedAudio = false;
         if (!audioEl.src) {
-          if (state.activeEventId === 'main' || !hasEnteredCeremonies) {
+          if (!hasEnteredCeremonies || state.activeEventId === 'main') {
             playMainMusic(true);
           } else {
             playEventRepoMusic(state.activeEventId || 'sagan', true);
@@ -1634,11 +1672,11 @@
 
     // ==================== 4. FULL-BLEED ANIMATED CEREMONY REEL (ALL 8 FUNCTIONS) ====================
     function getStrictEventImage(ev) {
-      const fallbackGif = EVENT_GIF_MAP[ev.id] || 'anandkaraj.gif';
+      const fallbackGif = EVENT_GIF_MAP[ev.id] || 'Anandkaraj.gif';
       if (ev.imgUrl && ev.imgUrl.trim()) {
         const val = ev.imgUrl.trim();
         if (!/^https?:\/\//i.test(val) && !val.startsWith('data:')) {
-          const asGif = val.replace(/\.png$/i, '.gif');
+          const asGif = val.replace(/\.(png|jpg|jpeg|webp)$/i, '.gif');
           if (ev.id === 'sehrabandi' && asGif.toLowerCase() === 'ghudchadi.gif') {
             return 'sehrabandi.gif';
           }
@@ -1654,9 +1692,14 @@
       document.getElementById('events-list').innerHTML = filtered.map((ev) => {
         const rawSrc = getStrictEventImage(ev);
         const isVideo = /\.(mp4|webm|mov)(\?.*)?$/i.test(rawSrc);
+        const altGif = rawSrc.charAt(0).toUpperCase() === rawSrc.charAt(0).toLowerCase()
+          ? rawSrc
+          : (rawSrc.charAt(0) === rawSrc.charAt(0).toUpperCase()
+              ? rawSrc.charAt(0).toLowerCase() + rawSrc.slice(1)
+              : rawSrc.charAt(0).toUpperCase() + rawSrc.slice(1));
         const fallbackAttr = ev.id === 'sehrabandi'
-          ? `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='Sehrabandi.gif';}else if(this.dataset.fb==='1'){this.dataset.fb='2';this.src='ghudchadi.gif';}else{this.style.opacity='0.25';}"`
-          : `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.getAttribute('src').toLowerCase();}else{this.style.opacity='0.25';}"`;
+          ? `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='Sehrabandi.gif';}else if(this.dataset.fb==='1'){this.dataset.fb='2';this.src='ghudchadi.gif';}else if(this.dataset.fb==='2'){this.dataset.fb='3';this.src='Ghudchadi.gif';}else{this.style.opacity='0.25';}"`
+          : `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${altGif}';}else{this.style.opacity='0.25';}"`;
         const mediaTag = isVideo
           ? `<video src="${rawSrc}" autoplay loop muted playsinline class="cinema-bg-media"></video>`
           : `<img src="${rawSrc}" alt="${ev.title}" class="cinema-bg-media" ${fallbackAttr} />`;
@@ -1718,7 +1761,7 @@
 
       ceremonyScrollObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.45) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.35) {
             const evId = entry.target.getAttribute('data-ev-id');
             if (evId) {
               hasEnteredCeremonies = true;
@@ -1728,27 +1771,28 @@
             }
           }
         });
-      }, { threshold: [0.45] });
+      }, { threshold: [0.35] });
 
       slides.forEach(slide => ceremonyScrollObserver.observe(slide));
     }
 
     function setupInitialMainAudioAutoplay() {
       playMainMusic();
-      const unlockOnce = () => {
-        if (!isAudioPlaying && !userPausedAudio) {
-          if (!hasEnteredCeremonies || state.activeEventId === 'main') {
-            playMainMusic();
-          } else {
-            playEventRepoMusic(state.activeEventId);
-          }
+      const unlockAudio = () => {
+        if (userPausedAudio) return;
+        if (!hasEnteredCeremonies || state.activeEventId === 'main') {
+          playMainMusic();
+        } else {
+          playEventRepoMusic(state.activeEventId);
         }
-        ['pointerdown', 'touchstart', 'keydown'].forEach(evt =>
-          window.removeEventListener(evt, unlockOnce)
-        );
+        if (isAudioPlaying) {
+          ['pointerdown', 'touchstart', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
+            window.removeEventListener(evt, unlockAudio)
+          );
+        }
       };
-      ['pointerdown', 'touchstart', 'keydown'].forEach(evt =>
-        window.addEventListener(evt, unlockOnce, { passive: true })
+      ['pointerdown', 'touchstart', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
+        window.addEventListener(evt, unlockAudio, { passive: true })
       );
 
       window.addEventListener('scroll', () => {
@@ -1756,7 +1800,7 @@
         const firstSlide = document.querySelector('.cinema-ceremony-slide[data-ev-id]');
         if (!firstSlide) return;
         const rect = firstSlide.getBoundingClientRect();
-        if (rect.top > window.innerHeight * 0.65 && hasEnteredCeremonies) {
+        if (rect.top > window.innerHeight * 0.72 && hasEnteredCeremonies) {
           hasEnteredCeremonies = false;
           if (state.activeEventId !== 'main') {
             playMainMusic();
@@ -2016,7 +2060,7 @@
       document.getElementById('invite-date-pill').textContent = s.datePill;
       document.getElementById('invite-city-label').textContent = s.cityLabel;
       document.getElementById('header-date-city').textContent = `${s.datePill} • ${s.cityLabel}`;
-      document.getElementById('hero-couple-img').src = s.coupleImg || '270000.jpg';
+      document.getElementById('hero-couple-img').src = s.coupleImg || '270000.gif';
       document.getElementById('etiquette-text').textContent = s.etiquette;
 
       document.getElementById('travel-guide-content').innerHTML = (s.travelGuide || '').split('\n').map(line => `<p>${line}</p>`).join('');
@@ -2155,8 +2199,8 @@
     }
 
     function resetCoupleImage() {
-      document.getElementById('cfg-couple-img-url').value = '270000.jpg';
-      document.getElementById('admin-couple-preview').src = '270000.jpg';
+      document.getElementById('cfg-couple-img-url').value = '270000.gif';
+      document.getElementById('admin-couple-preview').src = '270000.gif';
     }
 
     function handleShagunQrUpload(event) {
@@ -2189,8 +2233,8 @@
       document.getElementById('cfg-hosts-names').value = s.hostsNames;
       document.getElementById('cfg-date-pill').value = s.datePill;
       document.getElementById('cfg-city-label').value = s.cityLabel;
-      document.getElementById('cfg-couple-img-url').value = s.coupleImg || '270000.jpg';
-      document.getElementById('admin-couple-preview').src = s.coupleImg || '270000.jpg';
+      document.getElementById('cfg-couple-img-url').value = s.coupleImg || '270000.gif';
+      document.getElementById('admin-couple-preview').src = s.coupleImg || '270000.gif';
       document.getElementById('cfg-yt-id').value = s.ytId || '';
       document.getElementById('cfg-ai-title').value = s.aiGalleryTitle || DEFAULT_SETTINGS.aiGalleryTitle;
       document.getElementById('cfg-ai-btn1-label').value = s.aiGalleryBtn1Label || DEFAULT_SETTINGS.aiGalleryBtn1Label;
@@ -2220,7 +2264,7 @@
             <div><label class="text-[11px] text-gold-light">Venue</label><input data-ev-idx="${i}" data-ev-key="venue" value="${ev.venue}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
             <div><label class="text-[11px] text-gold-light">Dress Code</label><input data-ev-idx="${i}" data-ev-key="dress" value="${ev.dress}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
             <div><label class="text-[11px] text-gold-light">Day</label><select data-ev-idx="${i}" data-ev-key="day" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-cosmos text-white"><option value="day1" ${ev.day === 'day1' ? 'selected' : ''}>3rd April</option><option value="day2" ${ev.day === 'day2' ? 'selected' : ''}>4th April</option></select></div>
-            <div class="sm:col-span-2"><label class="text-[11px] text-gold-light">Repo GIF Filename (e.g. sagan.gif)</label><input data-ev-idx="${i}" data-ev-key="imgUrl" value="${ev.imgUrl || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
+            <div class="sm:col-span-2"><label class="text-[11px] text-gold-light">Repo GIF Filename (e.g. Sagan.gif)</label><input data-ev-idx="${i}" data-ev-key="imgUrl" value="${ev.imgUrl || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
             <div><label class="text-[11px] text-gold-light">Repo MP3 Filename</label><input data-ev-idx="${i}" data-ev-key="audioFile" value="${ev.audioFile || ''}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white font-mono" /></div>
             <div class="sm:col-span-3"><label class="text-[11px] text-gold-light">Description</label><input data-ev-idx="${i}" data-ev-key="desc" value="${ev.desc}" class="w-full px-2.5 py-1.5 rounded-lg border border-gold/30 bg-white/10 text-white" /></div>
           </div>
@@ -2265,7 +2309,7 @@
         hostsNames: document.getElementById('cfg-hosts-names').value.trim() || DEFAULT_SETTINGS.hostsNames,
         datePill: document.getElementById('cfg-date-pill').value.trim() || DEFAULT_SETTINGS.datePill,
         cityLabel: document.getElementById('cfg-city-label').value.trim() || DEFAULT_SETTINGS.cityLabel,
-        coupleImg: document.getElementById('cfg-couple-img-url').value.trim() || '270000.jpg',
+        coupleImg: document.getElementById('cfg-couple-img-url').value.trim() || '270000.gif',
         ytId: document.getElementById('cfg-yt-id').value.trim() || DEFAULT_SETTINGS.ytId,
         aiGalleryTitle: document.getElementById('cfg-ai-title').value.trim() || DEFAULT_SETTINGS.aiGalleryTitle,
         aiGalleryBtn1Label: document.getElementById('cfg-ai-btn1-label').value.trim() || DEFAULT_SETTINGS.aiGalleryBtn1Label,
