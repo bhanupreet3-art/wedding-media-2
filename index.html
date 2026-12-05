@@ -399,7 +399,7 @@
           <div class="absolute inset-[-12px] rounded-full border border-dashed border-gold/80 animate-spin-slow"></div>
           <div class="absolute inset-[-22px] rounded-full border border-purple-400/30 animate-spin-slow" style="animation-direction:reverse;"></div>
           <div class="couple-medallion w-full h-full">
-            <img id="hero-couple-img" src="270000.gif" alt="Bhanupreet & Garvita" onerror="this.onerror=null; this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=BhanuGarvita';" />
+            <img id="hero-couple-img" src="270000.gif" alt="Bhanupreet & Garvita" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='270000.GIF';}else{this.onerror=null;this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=BhanuGarvita';}" />
           </div>
         </div>
 
@@ -862,7 +862,7 @@
     </div>
   </div>
 
-  <audio id="repo-music-player" loop preload="none"></audio>
+  <audio id="repo-music-player" src="main.mp3" autoplay loop playsinline preload="auto"></audio>
 
   <script>
     // ==================== FIREBASE CLOUD CONFIG ====================
@@ -1061,6 +1061,7 @@
       photos: JSON.parse(localStorage.getItem('bg27_photos') || '[]'),
       settings: (() => {
         const s = { ...DEFAULT_SETTINGS, ...JSON.parse(localStorage.getItem('bg27_settings_v5') || '{}') };
+        if (!s.coupleImg || s.coupleImg === '270000.jpg') s.coupleImg = '270000.gif';
         if (s.datePill && (s.datePill.includes('2–3') || s.datePill.includes('2-3') || s.datePill.includes('2nd'))) {
           s.datePill = s.datePill.replace(/April\s*2\s*[–-]\s*3/gi, 'April 3–4').replace(/2nd\s*&\s*3rd\s*April/gi, '3rd & 4th April');
         }
@@ -1110,6 +1111,7 @@
             const data = doc.data();
             if (data.settings) {
               state.settings = { ...DEFAULT_SETTINGS, ...data.settings };
+              if (!state.settings.coupleImg || state.settings.coupleImg === '270000.jpg') state.settings.coupleImg = '270000.gif';
               if (state.settings.datePill && (state.settings.datePill.includes('2–3') || state.settings.datePill.includes('2-3') || state.settings.datePill.includes('2nd'))) {
                 state.settings.datePill = state.settings.datePill
                   .replace(/April\s*2\s*[–-]\s*3/gi, 'April 3–4')
@@ -1549,6 +1551,11 @@
           if (!list.includes(f)) list.push(f);
         });
       }
+      if (evId === 'anandkaraj') {
+        ['Anand karaj.mp3', 'AnandKaraj.mp3', 'Anand Karaj.mp3', 'anandkaraj.mp3', 'anand karaj.mp3', 'Anand_karaj.mp3', 'Anand-karaj.mp3'].forEach(f => {
+          if (!list.includes(f)) list.push(f);
+        });
+      }
       return list.map(resolveRepoAudioSrc).filter(Boolean);
     }
 
@@ -1778,6 +1785,10 @@
 
     function setupInitialMainAudioAutoplay() {
       playMainMusic();
+      // Retry autoplay briefly on load in case audio element finishes buffering slightly after DOMContentLoaded
+      setTimeout(() => { if (!isAudioPlaying && !userPausedAudio && !hasEnteredCeremonies) playMainMusic(); }, 350);
+      setTimeout(() => { if (!isAudioPlaying && !userPausedAudio && !hasEnteredCeremonies) playMainMusic(); }, 1100);
+
       const unlockAudio = () => {
         if (userPausedAudio) return;
         if (!hasEnteredCeremonies || state.activeEventId === 'main') {
@@ -1786,12 +1797,12 @@
           playEventRepoMusic(state.activeEventId);
         }
         if (isAudioPlaying) {
-          ['pointerdown', 'touchstart', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
+          ['pointerdown', 'touchstart', 'touchend', 'mousedown', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
             window.removeEventListener(evt, unlockAudio)
           );
         }
       };
-      ['pointerdown', 'touchstart', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
+      ['pointerdown', 'touchstart', 'touchend', 'mousedown', 'click', 'keydown', 'wheel', 'scroll'].forEach(evt =>
         window.addEventListener(evt, unlockAudio, { passive: true })
       );
 
@@ -2060,7 +2071,8 @@
       document.getElementById('invite-date-pill').textContent = s.datePill;
       document.getElementById('invite-city-label').textContent = s.cityLabel;
       document.getElementById('header-date-city').textContent = `${s.datePill} • ${s.cityLabel}`;
-      document.getElementById('hero-couple-img').src = s.coupleImg || '270000.gif';
+      const resolvedCoupleImg = (!s.coupleImg || s.coupleImg === '270000.jpg') ? '270000.gif' : s.coupleImg;
+      document.getElementById('hero-couple-img').src = resolvedCoupleImg;
       document.getElementById('etiquette-text').textContent = s.etiquette;
 
       document.getElementById('travel-guide-content').innerHTML = (s.travelGuide || '').split('\n').map(line => `<p>${line}</p>`).join('');
