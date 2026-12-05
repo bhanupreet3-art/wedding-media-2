@@ -136,7 +136,7 @@
       display: block;
     }
 
-    /* Full-Width Edge-to-Edge Animated Ceremony Reel */
+    /* Full-Width Edge-to-Edge Animated Ceremony Reel (Full Artwork Fit + Auto-Scroll Audio) */
     .cinema-ceremony-slide {
       position: relative;
       width: 100%;
@@ -166,7 +166,6 @@
       object-position: center center;
       display: block;
       animation: cinemaBreath 14s ease-in-out infinite;
-      will-change: transform;
     }
     .cinema-vignette {
       position: absolute;
@@ -266,9 +265,12 @@
         <div class="text-[11px] uppercase tracking-[0.28em] text-purple-200/80">A Celestial Union</div>
       </div>
 
+      <!-- Center Interactive Star Button -->
       <div class="flex flex-col items-center space-y-4">
         <button id="north-star-trigger" type="button" onclick="triggerStarShowerReveal()" class="north-star-btn" aria-label="Click the star to trigger a star shower and open the wedding invitation">
+          <!-- Outer Orbital Ring -->
           <div class="absolute inset-2 rounded-full border border-dashed border-gold/60 animate-spin-slow pointer-events-none"></div>
+          <!-- Radiant 8-Point Golden Star -->
           <svg class="north-star-svg w-24 h-24 text-gold-light" viewBox="0 0 120 120" fill="none">
             <defs>
               <radialGradient id="starCoreGrad" cx="50%" cy="50%" r="50%">
@@ -278,7 +280,9 @@
                 <stop offset="100%" stop-color="#9A7418"/>
               </radialGradient>
             </defs>
+            <!-- Long Cardinal Rays -->
             <path d="M60 4 L68 52 L116 60 L68 68 L60 116 L52 68 L4 60 L52 52 Z" fill="url(#starCoreGrad)"/>
+            <!-- Diagonal Star Rays -->
             <path d="M24 24 L56 52 L60 18 L64 52 L96 24 L68 56 L102 60 L68 64 L96 96 L64 68 L60 102 L56 68 L24 96 L52 64 L18 60 L52 56 Z" fill="rgba(248, 232, 184, 0.72)"/>
             <circle cx="60" cy="60" r="10" fill="#FFFFFF"/>
           </svg>
@@ -308,6 +312,7 @@
         </div>
       </a>
 
+      <!-- Quick Chapter Jumpers (Desktop) -->
       <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold text-parchment/90">
         <a href="#stage-invite" onclick="showMainExperience()" class="hover:text-gold-light transition">Invitation</a>
         <a href="#stage-ceremonies" onclick="showMainExperience()" class="hover:text-gold-light transition">8 Ceremonies</a>
@@ -319,7 +324,7 @@
       <div class="flex items-center gap-1.5">
         <button onclick="toggleMusicDrawer()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-gold/40 text-gold-light text-xs font-semibold hover:bg-white/20 transition">
           <i id="header-music-icon" data-lucide="music" class="w-3.5 h-3.5 text-gold"></i>
-          <span id="header-track-name" class="max-w-[92px] truncate hidden sm:inline">Anand Karaj</span>
+          <span id="header-track-name" class="max-w-[92px] truncate hidden sm:inline">Main Theme</span>
         </button>
 
         <button onclick="openAdminPanel()" class="flex items-center gap-1 px-3 py-1.5 rounded-full bg-crimson text-gold-light border border-gold/50 text-xs font-semibold hover:bg-crimson-light transition">
@@ -333,13 +338,14 @@
       </div>
     </div>
 
+    <!-- Collapsible Soundscape Drawer (Plays Repo MP3s for All 8 Functions) -->
     <div id="music-drawer" class="hidden max-w-md mx-auto mt-2 glass-hud rounded-3xl p-4 space-y-3 pointer-events-auto">
       <div class="flex items-center justify-between">
         <div class="flex items-center gap-2">
           <div class="w-8 h-8 rounded-full bg-crimson text-gold flex items-center justify-center"><i data-lucide="disc-3" class="w-4 h-4 animate-spin-slow"></i></div>
           <div>
             <div class="text-[10px] uppercase tracking-widest text-gold font-bold">Ceremony Music Player</div>
-            <div id="player-now-playing" class="text-xs font-bold text-white">Anand Karaj</div>
+            <div id="player-now-playing" class="text-xs font-bold text-white">Main Theme (main.mp3)</div>
           </div>
         </div>
         <div class="flex items-center gap-1.5">
@@ -375,15 +381,19 @@
   <!-- ==================== MAIN FULL-SCREEN GALACTIC EXPERIENCE ==================== -->
   <main id="main-experience">
 
+    <!-- CHAPTER 1: FULL-SCREEN 100dvh GALACTIC COSMOS, NEBULA & CONSTELLATION HERO -->
     <section id="stage-hero" class="fullscreen-stage">
+      <!-- Live 60fps HTML5 Galactic Canvas: Swirling Spiral Galaxy, Nebula Clouds, Shooting Stars & Constellations -->
       <canvas id="galactic-hero-canvas"></canvas>
 
+      <!-- Top Ribbon -->
       <div class="relative z-10 pt-20 px-4 text-center">
         <div id="top-announcement" class="inline-block px-4 py-1.5 rounded-full glass-hud text-[11px] sm:text-xs text-gold-light font-medium">
           ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ • Two Souls Written in the Stars
         </div>
       </div>
 
+      <!-- Center Hero Overlay -->
       <div class="relative z-10 max-w-xl mx-auto px-5 text-center my-auto py-6 space-y-5">
         <div class="relative mx-auto w-44 h-44 sm:w-56 sm:h-56 flex items-center justify-center">
           <div class="absolute inset-[-12px] rounded-full border border-dashed border-gold/80 animate-spin-slow"></div>
@@ -411,6 +421,7 @@
         </div>
       </div>
 
+      <!-- Bottom Scroll Cue -->
       <div class="relative z-10 pb-6 text-center">
         <a href="#stage-invite" class="inline-flex flex-col items-center text-[11px] uppercase tracking-[0.25em] text-gold-light/90 hover:text-white transition">
           <span>Scroll Through the Stars</span>
@@ -419,6 +430,7 @@
       </div>
     </section>
 
+    <!-- CHAPTER 2: FULL-BLEED ROYAL INVITATION & LIVE COUNTDOWN -->
     <section id="stage-invite" class="relative w-full py-16 sm:py-24 px-5 bg-gradient-to-b from-[#07051A] via-[#210A38] to-[#3B0718] border-t border-gold/30 text-center">
       <div class="max-w-2xl mx-auto space-y-6">
         <div class="font-gurmukhi text-gold-light text-xl sm:text-2xl font-bold">ੴ ਸਤਿ ਨਾਮੁ ਕਰਤਾ ਪੁਰਖੁ • Ik Onkar</div>
@@ -440,6 +452,7 @@
           <p class="font-serif italic text-base sm:text-lg text-parchment/80 pt-1">beloved daughter of The Mehrotra Family</p>
         </div>
 
+        <!-- Live Countdown Strip -->
         <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto pt-2">
           <div class="crimson-glass rounded-2xl p-3.5"><div id="cd-days" class="font-display text-2xl sm:text-3xl font-bold text-gold-light">---</div><div class="text-[10px] uppercase tracking-widest text-parchment/75">Days</div></div>
           <div class="crimson-glass rounded-2xl p-3.5"><div id="cd-hours" class="font-display text-2xl sm:text-3xl font-bold text-gold-light">--</div><div class="text-[10px] uppercase tracking-widest text-parchment/75">Hours</div></div>
@@ -458,7 +471,9 @@
       </div>
     </section>
 
+    <!-- CHAPTER 3: FULL-BLEED ANIMATED CEREMONY REEL (ALL 8 FUNCTIONS & REPO MP3s) -->
     <section id="stage-ceremonies" class="w-full">
+      <!-- Sticky Day Filter Header -->
       <div class="sticky top-16 z-30 py-3 px-4 bg-cosmos/85 backdrop-blur-md border-y border-gold/30 flex flex-wrap items-center justify-between gap-2">
         <div class="font-display text-sm sm:text-lg font-bold text-gold-light">3rd &amp; 4th April Celebrations</div>
         <div class="flex gap-1.5">
@@ -468,8 +483,10 @@
         </div>
       </div>
 
+      <!-- Edge-to-Edge Fullscreen Animated Ceremony Slides -->
       <div id="events-list" class="w-full"></div>
 
+      <!-- Etiquette Banner -->
       <div class="px-5 py-6 bg-crimson-dark border-t border-gold/30 text-center">
         <p id="etiquette-text" class="max-w-2xl mx-auto text-xs sm:text-sm text-gold-light/90">
           Anand Karaj Etiquette (4th April, 1:00 PM): All guests are requested to cover their heads with a rumala, scarf, or dupatta inside the Gurudwara Sahib Darbar Hall and remove footwear at the Joda Ghar.
@@ -477,6 +494,7 @@
       </div>
     </section>
 
+    <!-- CHAPTER 4: FULL-BLEED VENUES & NAVIGATION -->
     <section id="stage-venues" class="w-full py-16 px-4 sm:px-8 bg-gradient-to-b from-[#1A0618] to-[#080620] border-t border-gold/30 space-y-8">
       <div class="max-w-4xl mx-auto text-center space-y-2">
         <div class="font-gurmukhi text-gold text-lg font-semibold">ਸਥਾਨ ਅਤੇ ਦਿਸ਼ਾਵਾਂ</div>
@@ -506,6 +524,7 @@
       </div>
     </section>
 
+    <!-- CHAPTER 5: AI PHOTO FINDER (FOTOOWL), LIVE STREAM, POLAROIDS & SHAGUN -->
     <section id="stage-gallery" class="w-full py-16 px-4 sm:px-8 bg-gradient-to-b from-[#080620] to-[#26061A] border-t border-gold/30 space-y-8">
       <div class="max-w-4xl mx-auto glass-hud rounded-3xl p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-5">
         <div class="space-y-1.5 text-center sm:text-left">
@@ -550,6 +569,7 @@
         </div>
       </div>
 
+      <!-- Polaroid Guest Wall -->
       <div class="max-w-4xl mx-auto glass-hud rounded-3xl p-6 sm:p-8 space-y-5">
         <div class="flex flex-wrap items-center justify-between gap-3">
           <div>
@@ -565,6 +585,7 @@
       </div>
     </section>
 
+    <!-- CHAPTER 6: MULTI-STEP RSVP, VIP QR PASS & GUESTBOOK BLESSINGS -->
     <section id="stage-rsvp" class="w-full py-16 px-4 sm:px-8 bg-gradient-to-b from-[#26061A] to-[#050414] border-t border-gold/30 space-y-12">
       <div class="max-w-4xl mx-auto grid md:grid-cols-5 gap-6">
         <div class="md:col-span-3 crimson-glass rounded-3xl p-6 sm:p-8">
@@ -660,6 +681,7 @@
         </div>
       </div>
 
+      <!-- Blessings Guestbook -->
       <div class="max-w-3xl mx-auto glass-hud rounded-3xl p-6 sm:p-8 space-y-5 text-center">
         <div>
           <div class="font-gurmukhi text-gold text-base font-bold">ਪਿਆਰ ਅਤੇ ਅਸੀਸਾਂ ਸਹਿਤ</div>
@@ -711,6 +733,7 @@
         <button onclick="switchAdminSubTab('shagun')" data-asub="shagun" class="asub-btn px-3.5 py-2 rounded-xl text-xs font-bold text-gold-light">5. Shagun QR &amp; PIN</button>
       </div>
 
+      <!-- SUB-TAB 1: GUESTS -->
       <div id="asub-guests" class="asub-panel space-y-5">
         <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div class="glass-hud p-4 rounded-2xl"><div class="text-xs text-purple-200">Total RSVPs</div><div id="stat-rsvps" class="font-display text-2xl font-bold text-gold-light mt-1">0</div></div>
@@ -732,6 +755,7 @@
         </div>
       </div>
 
+      <!-- SUB-TAB 2: GENERAL, IMAGES & FOTOOWL -->
       <div id="asub-general" class="asub-panel hidden space-y-5">
         <div class="glass-hud rounded-3xl p-6 space-y-4">
           <h3 class="font-display text-lg font-bold text-gold-light">Couple Image, Invite Text &amp; FotoOwl Links</h3>
@@ -771,12 +795,13 @@
         </div>
       </div>
 
+      <!-- SUB-TAB 3: ALL 8 FUNCTIONS & REPO MP3s -->
       <div id="asub-functions" class="asub-panel hidden space-y-5">
         <div class="glass-hud rounded-3xl p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h3 class="font-display text-lg font-bold text-gold-light">All 8 Functions • Repo GIFs &amp; Repo MP3 Files</h3>
-              <p class="text-xs text-purple-200/80">Uses <code>Sagan.gif</code>, <code>Mehndi.gif</code>, <code>Gharoli.gif</code>, <code>Haldi.gif</code>, <code>Sehrabandi.gif</code>, <code>Baarat.gif</code>, <code>Anandkaraj.gif</code>, and <code>Reception.gif</code> alongside your MP3 files.</p>
+              <h3 class="font-display text-lg font-bold text-gold-light">All 8 Functions • Repo Images &amp; Repo MP3 Files</h3>
+              <p class="text-xs text-purple-200/80">Automatically loads <code>Sagan.mp3</code>, <code>Mehndi.mp3</code>, <code>Gharoli.mp3</code>, <code>Haldi.mp3</code>, <code>Sehrabandi.mp3</code>, <code>Baarat.mp3</code>, <code>Anand karaj.mp3</code>, and <code>Reception.mp3</code> directly from your GitHub repo root.</p>
             </div>
             <button onclick="resetDefaultSchedule()" class="px-3.5 py-2 rounded-full bg-white/15 text-gold-light border border-gold/50 text-xs font-bold">Reset 8 Functions Defaults</button>
           </div>
@@ -786,6 +811,7 @@
         </div>
       </div>
 
+      <!-- SUB-TAB 4: VENUES & MAP LINKS -->
       <div id="asub-venues" class="asub-panel hidden space-y-5">
         <div class="glass-hud rounded-3xl p-6 space-y-4">
           <div class="flex flex-wrap items-center justify-between gap-2">
@@ -802,6 +828,7 @@
         </div>
       </div>
 
+      <!-- SUB-TAB 5: SHAGUN QR & PIN -->
       <div id="asub-shagun" class="asub-panel hidden space-y-5">
         <div class="glass-hud rounded-3xl p-6 space-y-4">
           <h3 class="font-display text-lg font-bold text-gold-light">Shagun QR &amp; Secret Host PIN</h3>
@@ -824,7 +851,7 @@
   </div>
 
   <!-- Digital Shagun Modal -->
-  <div id="shagun-modal" class="hidden fixed inset-0 z-[60] bg-black/75 backdrop-blur-md flex items-center justify-center p-4">
+  <div id="shagun-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-md flex items-center justify-center p-4">
     <div class="bg-parchment text-stone-900 rounded-3xl max-w-sm w-full p-6 text-center border-2 border-gold space-y-4 relative shadow-2xl">
       <button onclick="document.getElementById('shagun-modal').classList.add('hidden')" class="absolute top-4 right-4 text-stone-500 hover:text-crimson"><i data-lucide="x" class="w-5 h-5"></i></button>
       <div class="text-xs font-bold uppercase tracking-widest text-gold-dark">Warmest Gratitude</div>
@@ -838,6 +865,7 @@
   <audio id="repo-music-player" loop preload="none"></audio>
 
   <script>
+    // ==================== FIREBASE CLOUD CONFIG ====================
     const FIREBASE_CONFIG = {
       apiKey: "AIzaSyCSCaNQ9HVr00Bmi04aGebbBR-yX0u_AFs",
       authDomain: "bhanu-garvita-wedding.firebaseapp.com",
@@ -854,15 +882,16 @@
       mehendi: 'Mehndi.gif',
       gharoli: 'Gharoli.gif',
       haldi: 'Haldi.gif',
-      sehrabandi: 'Sehrabandi.gif',
+      sehrabandi: 'sehrabandi.gif',
       baraat: 'Baarat.gif',
       anandkaraj: 'Anandkaraj.gif',
       reception: 'Reception.gif'
     };
 
+    // Exact 8 Functions, Dates, Timings, Matching GIF Filenames & Repo MP3 Filenames
     const DEFAULT_EVENTS = [
       {
-        id: 'sagan', schemaVersion: 6, day: 'day1',
+        id: 'sagan', schemaVersion: 7, day: 'day1',
         title: 'Sagan & Engagement',
         gurmukhi: 'ਸ਼ਗਨ ਅਤੇ ਮੰਗਣੀ ਸਮਾਰੋਹ',
         date: 'Saturday, 3rd April 2027',
@@ -875,7 +904,7 @@
         desc: 'Auspicious Tilak & Shagun blessings from both families, ring exchange ceremony, and celebratory afternoon lunch.'
       },
       {
-        id: 'mehendi', schemaVersion: 6, day: 'day1',
+        id: 'mehendi', schemaVersion: 7, day: 'day1',
         title: 'Mehndi & Ladies Sangeet',
         gurmukhi: 'ਮਹਿੰਦੀ ਅਤੇ ਲੇਡੀਜ਼ ਸੰਗੀਤ',
         date: 'Saturday, 3rd April 2027',
@@ -888,7 +917,7 @@
         desc: 'Bridal henna artistry, dholki folk songs, family dance performances, and festive evening celebrations.'
       },
       {
-        id: 'gharoli', schemaVersion: 6, day: 'day1',
+        id: 'gharoli', schemaVersion: 7, day: 'day1',
         title: 'Gharoli',
         gurmukhi: 'ਘੜੋਲੀ ਦੀ ਰਸਮ',
         date: 'Saturday, 3rd April 2027',
@@ -901,7 +930,7 @@
         desc: 'Traditional sacred earthen pot ritual illuminated with glowing diyas, folk songs, and joyful family blessings.'
       },
       {
-        id: 'haldi', schemaVersion: 6, day: 'day2',
+        id: 'haldi', schemaVersion: 7, day: 'day2',
         title: 'Haldi & Vatna',
         gurmukhi: 'ਹਲਦੀ ਅਤੇ ਵਟਣਾ',
         date: 'Sunday, 4th April 2027',
@@ -914,20 +943,20 @@
         desc: 'Morning turmeric paste blessing at sunrise with marigold flower showers and traditional breakfast.'
       },
       {
-        id: 'sehrabandi', schemaVersion: 6, day: 'day2',
+        id: 'sehrabandi', schemaVersion: 7, day: 'day2',
         title: 'Sehrabandi & Gurchari',
         gurmukhi: 'ਸਿਹਰਾਬੰਦੀ ਅਤੇ ਘੋੜਚੜ੍ਹੀ',
         date: 'Sunday, 4th April 2027',
         time: '9:00 AM',
         venue: 'Groom Residence / Hotel Porch',
         dress: 'Royal Turbans, Safas & Festive Silk',
-        imgUrl: 'Sehrabandi.gif',
+        imgUrl: 'sehrabandi.gif',
         audioFile: 'Sehrabandi.mp3',
         particle: 'sparkle',
         desc: 'Tying of the groom’s sehra and kalgi by family elders, followed by the traditional decorated mare mounting ceremony.'
       },
       {
-        id: 'baraat', schemaVersion: 6, day: 'day2',
+        id: 'baraat', schemaVersion: 7, day: 'day2',
         title: 'Baraat',
         gurmukhi: 'ਸ਼ਾਹੀ ਬਰਾਤ ਅਤੇ ਮਿਲਣੀ',
         date: 'Sunday, 4th April 2027',
@@ -940,7 +969,7 @@
         desc: 'Joyous dhol-led wedding procession arriving at the Gurudwara Sahib, followed by warm Milni garlands.'
       },
       {
-        id: 'anandkaraj', schemaVersion: 6, day: 'day2',
+        id: 'anandkaraj', schemaVersion: 7, day: 'day2',
         title: 'Anand Karaj',
         gurmukhi: 'ਆਨੰਦ ਕਾਰਜ ਅਤੇ ਗੁਰੂ ਕਾ ਲੰਗਰ',
         date: 'Sunday, 4th April 2027',
@@ -953,7 +982,7 @@
         desc: 'Sacred Ardas and four Laavan hymns around Sri Guru Granth Sahib Ji, followed by Guru Ka Langar.'
       },
       {
-        id: 'reception', schemaVersion: 6, day: 'day2',
+        id: 'reception', schemaVersion: 7, day: 'day2',
         title: 'Reception',
         gurmukhi: 'ਸ਼ਾਹੀ ਰਿਸੈਪਸ਼ਨ ਸਮਾਰੋਹ',
         date: 'Sunday, 4th April 2027',
@@ -966,6 +995,22 @@
         desc: 'Starlit evening welcome of the newlyweds, couple dance, live music, gourmet dinner, and celebratory toasts.'
       }
     ];
+
+    function normalizeEventsToGif(eventsList) {
+      return (eventsList || DEFAULT_EVENTS).map(ev => {
+        const mappedGif = EVENT_GIF_MAP[ev.id];
+        let nextImg = (ev.imgUrl || '').trim();
+        if (!nextImg) {
+          nextImg = mappedGif || 'Anandkaraj.gif';
+        } else if (!/^https?:\/\//i.test(nextImg) && !nextImg.startsWith('data:')) {
+          nextImg = nextImg.replace(/\.png$/i, '.gif');
+          if (ev.id === 'sehrabandi' && (nextImg.toLowerCase() === 'ghudchadi.gif' || nextImg.toLowerCase() === 'sehrabandi.gif')) {
+            nextImg = 'sehrabandi.gif';
+          }
+        }
+        return { ...ev, imgUrl: nextImg, schemaVersion: 7 };
+      });
+    }
 
     const DEFAULT_VENUES = [
       { id: 'v1', tag: '3rd April • Sagan, Mehndi & Gharoli', name: 'Celebration Venue & Lawns, NCR', addr: 'Gurugram / Delhi NCR', mapLink: 'https://maps.google.com/?q=Gurugram+Delhi+NCR', embedQuery: 'Gurugram Haryana' },
@@ -995,22 +1040,6 @@
       adminPin: '5238'
     };
 
-    function normalizeEventsToGif(eventsList) {
-      return (eventsList || DEFAULT_EVENTS).map(ev => {
-        const mappedGif = EVENT_GIF_MAP[ev.id];
-        let nextImg = (ev.imgUrl || '').trim();
-        if (!nextImg) {
-          nextImg = mappedGif || 'Anandkaraj.gif';
-        } else if (!/^https?:\/\//i.test(nextImg) && !nextImg.startsWith('data:')) {
-          nextImg = nextImg.replace(/\.png$/i, '.gif');
-          if (mappedGif && nextImg.toLowerCase() === 'ghudchadi.gif') {
-            nextImg = mappedGif;
-          }
-        }
-        return { ...ev, imgUrl: nextImg, schemaVersion: 6 };
-      });
-    }
-
     let state = {
       rsvps: JSON.parse(localStorage.getItem('bg27_rsvps') || '[]'),
       blessings: JSON.parse(localStorage.getItem('bg27_blessings') || '[]'),
@@ -1023,7 +1052,7 @@
         return s;
       })(),
       events: (() => {
-        const saved = JSON.parse(localStorage.getItem('bg27_events_v6') || localStorage.getItem('bg27_events_v5') || 'null');
+        const saved = JSON.parse(localStorage.getItem('bg27_events_v7') || localStorage.getItem('bg27_events_v5') || 'null');
         if (Array.isArray(saved) && saved.length === 8 && saved.some(e => e.id === 'gharoli')) {
           return normalizeEventsToGif(saved);
         }
@@ -1032,7 +1061,7 @@
       venues: JSON.parse(localStorage.getItem('bg27_venues') || 'null') || DEFAULT_VENUES,
       currentPass: JSON.parse(localStorage.getItem('bg27_my_pass') || 'null'),
       activeVenueIdx: 0,
-      activeEventId: 'anandkaraj'
+      activeEventId: 'main'
     };
 
     if (state.blessings.length === 0) {
@@ -1079,7 +1108,7 @@
             }
             if (Array.isArray(data.venues) && data.venues.length) state.venues = data.venues;
             localStorage.setItem('bg27_settings_v5', JSON.stringify(state.settings));
-            localStorage.setItem('bg27_events_v6', JSON.stringify(state.events));
+            localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
             localStorage.setItem('bg27_venues', JSON.stringify(state.venues));
             applyAllContent();
           }
@@ -1087,6 +1116,7 @@
       } catch (e) { console.error(e); }
     }
 
+    // ==================== 0. INTERACTIVE STAR SHOWER COVER ENGINE ====================
     let starShowerActive = false;
     let coverDismissed = false;
 
@@ -1106,6 +1136,7 @@
       resize();
       window.addEventListener('resize', resize);
 
+      // Ambient background stars
       const bgStars = Array.from({ length: 120 }, () => ({
         x: Math.random() * W,
         y: Math.random() * H,
@@ -1114,6 +1145,7 @@
         speed: 0.02 + Math.random() * 0.03
       }));
 
+      // Shower particles spawned upon clicking the star
       const showerParticles = [];
 
       window.spawnStarShowerBurst = () => {
@@ -1121,6 +1153,7 @@
         const cy = H * 0.48;
         const palette = ['#FFFFFF', '#F8E8B8', '#D4AF37', '#E9D5FF', '#FBCFE8'];
 
+        // 1) 55 radial stardust & 4-point star bursts exploding from the center star
         for (let i = 0; i < 55; i++) {
           const angle = (Math.PI * 2 * i) / 55 + (Math.random() - 0.5) * 0.25;
           const speed = 3.5 + Math.random() * 9.5;
@@ -1137,6 +1170,7 @@
           });
         }
 
+        // 2) 45 diagonal meteor shower streaks cascading across the entire sky
         for (let i = 0; i < 45; i++) {
           showerParticles.push({
             type: 'meteor',
@@ -1171,6 +1205,7 @@
         if (coverDismissed) return;
         ctx.clearRect(0, 0, W, H);
 
+        // Twinkling stars
         bgStars.forEach(s => {
           s.phase += s.speed;
           const a = 0.25 + 0.75 * Math.abs(Math.sin(s.phase));
@@ -1180,6 +1215,7 @@
           ctx.fill();
         });
 
+        // Active star shower particles
         for (let i = showerParticles.length - 1; i >= 0; i--) {
           const p = showerParticles[i];
           p.x += p.vx;
@@ -1193,9 +1229,10 @@
           if (p.type === 'burst') {
             p.vx *= 0.97;
             p.vy *= 0.97;
-            p.vy += 0.06;
+            p.vy += 0.06; // subtle gravity shimmer
             drawFourPointStar(p.x, p.y, p.size, p.color, p.life);
           } else {
+            // Diagonal shooting meteor with glowing tail
             const tailX = p.x - p.vx * (p.len / 9);
             const tailY = p.y - p.vy * (p.len / 9);
             const grad = ctx.createLinearGradient(p.x, p.y, tailX, tailY);
@@ -1225,6 +1262,7 @@
         const AC = window.AudioContext || window.webkitAudioContext;
         const ctx = new AC();
         const now = ctx.currentTime;
+        // Ascending celestial harp / bell arpeggio
         [523.25, 659.25, 783.99, 1046.50, 1318.51, 1567.98].forEach((freq, idx) => {
           const osc = ctx.createOscillator();
           const gain = ctx.createGain();
@@ -1255,17 +1293,21 @@
 
       if (typeof window.spawnStarShowerBurst === 'function') {
         window.spawnStarShowerBurst();
+        // Second wave of star shower 260ms later for lush density
         setTimeout(() => window.spawnStarShowerBurst(), 260);
       }
 
-      playEventRepoMusic('anandkaraj');
+      // Start ceremony audio on user gesture
+      playMainMusic();
 
+      // Dissolve cover after the star shower sweeps across the screen
       setTimeout(() => {
         overlay?.classList.add('revealed');
         setTimeout(() => { coverDismissed = true; }, 1200);
       }, 1250);
     }
 
+    // ==================== 1. FULLSCREEN 60FPS GALACTIC COSMOS, NEBULA & CONSTELLATION ENGINE ====================
     function initGalacticHeroCanvas() {
       const canvas = document.getElementById('galactic-hero-canvas');
       if (!canvas) return;
@@ -1292,6 +1334,7 @@
         if (e.beta !== null) pointerY = Math.max(0, Math.min(1, 0.5 + (e.beta - 45) / 60));
       }, { passive: true });
 
+      // Deep-field multi-depth twinkling stars
       const stars = Array.from({ length: 160 }, () => ({
         x: Math.random(),
         y: Math.random(),
@@ -1302,6 +1345,7 @@
         hue: Math.random() > 0.7 ? '#F8E8B8' : (Math.random() > 0.5 ? '#C4B5FD' : '#FFFFFF')
       }));
 
+      // Spiral Galaxy Dust Arms
       const galaxyArms = Array.from({ length: 240 }, (_, i) => {
         const arm = i % 3;
         const dist = Math.pow(Math.random(), 0.75);
@@ -1314,12 +1358,14 @@
         };
       });
 
+      // Shooting stars
       const shootingStars = [];
       let t = 0;
 
       function renderFrame() {
         t += 0.008;
 
+        // 1. Deep Galactic Cosmos Background
         const bgGrad = ctx.createRadialGradient(W * 0.5, H * 0.42, 20, W * 0.5, H * 0.5, Math.max(W, H) * 0.85);
         bgGrad.addColorStop(0, '#1B1042');
         bgGrad.addColorStop(0.45, '#0B0826');
@@ -1327,6 +1373,7 @@
         ctx.fillStyle = bgGrad;
         ctx.fillRect(0, 0, W, H);
 
+        // 2. Glowing Nebula Clouds
         const cx = W * 0.5 + (pointerX - 0.5) * 35;
         const cy = H * 0.42 + (pointerY - 0.5) * 25;
 
@@ -1342,10 +1389,11 @@
         ctx.fillStyle = neb2;
         ctx.fillRect(0, 0, W, H);
 
+        // 3. Rotating Spiral Galaxy Behind Portrait
         const maxR = Math.min(W, H) * 0.46;
         ctx.save();
         ctx.translate(cx, cy);
-        ctx.scale(1, 0.62);
+        ctx.scale(1, 0.62); // Tilted galactic disc perspective
         galaxyArms.forEach(p => {
           const a = p.angle + t * (0.45 - p.dist * 0.2);
           const rx = Math.cos(a) * p.dist * maxR;
@@ -1357,6 +1405,7 @@
         });
         ctx.restore();
 
+        // 4. Parallax Twinkling Starfield
         stars.forEach(s => {
           s.phase += s.speed;
           const alpha = 0.25 + 0.75 * Math.abs(Math.sin(s.phase));
@@ -1370,6 +1419,7 @@
         });
         ctx.globalAlpha = 1;
 
+        // 5. Golden Shooting Stars
         if (Math.random() < 0.018 && shootingStars.length < 2) {
           shootingStars.push({
             x: Math.random() * W * 0.85,
@@ -1403,10 +1453,11 @@
     }
 
     function beginCelestialExperience() {
-      playEventRepoMusic('anandkaraj');
+      playMainMusic();
       document.getElementById('stage-invite')?.scrollIntoView({ behavior: 'smooth' });
     }
 
+    // ==================== 2. NAVIGATION & COUNTDOWN ====================
     function toggleFullMenu(open) {
       document.getElementById('full-menu-overlay').classList.toggle('hidden', !open);
     }
@@ -1448,13 +1499,16 @@
       document.getElementById('cd-secs').textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
     }
 
+    // ==================== 3. REPO MP3 AUDIO ENGINE (SAME REPO AS IMAGES) ====================
     let isAudioPlaying = false;
 
     function resolveRepoAudioSrc(rawFileOrUrl) {
       let u = (rawFileOrUrl || '').trim();
       if (!u) return '';
+      // Convert GitHub blob/raw web URLs to direct raw stream if full URL pasted
       const ghBlob = u.match(/^https?:\/\/github\.com\/([^\/]+)\/([^\/]+)\/(?:blob|raw)\/(.+)$/i);
       if (ghBlob) return `https://raw.githubusercontent.com/${ghBlob[1]}/${ghBlob[2]}/${ghBlob[3]}`;
+      // If relative filename like "Anand karaj.mp3", encode spaces safely for browser fetch
       if (!/^https?:\/\//i.test(u)) {
         return encodeURI(u);
       }
@@ -1466,15 +1520,59 @@
       renderPlaylistPills();
     }
 
+    let hasEnteredCeremonies = false;
+
     function renderPlaylistPills() {
-      document.getElementById('playlist-pills').innerHTML = state.events.map(ev => `
-        <button onclick="playEventRepoMusic('${ev.id}')" class="px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 transition ${state.activeEventId === ev.id ? 'bg-gold text-cosmos' : 'bg-white/10 text-parchment border border-gold/30'}">
+      const mainPill = `
+        <button onclick="playMainMusic(true)" class="px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 transition ${state.activeEventId === 'main' ? 'bg-gold text-cosmos' : 'bg-white/10 text-parchment border border-gold/30'}">
+          Main Theme
+        </button>
+      `;
+      document.getElementById('playlist-pills').innerHTML = mainPill + state.events.map(ev => `
+        <button onclick="playEventRepoMusic('${ev.id}', true)" class="px-3 py-1.5 rounded-full text-[11px] font-bold shrink-0 transition ${state.activeEventId === ev.id ? 'bg-gold text-cosmos' : 'bg-white/10 text-parchment border border-gold/30'}">
           ${ev.title}
         </button>
       `).join('');
     }
 
-    function playEventRepoMusic(evId) {
+    function playMainMusic(manual = false) {
+      if (manual) {
+        userPausedAudio = false;
+        hasEnteredCeremonies = false;
+      }
+      state.activeEventId = 'main';
+      const nowPlayingEl = document.getElementById('player-now-playing');
+      const headerTrackEl = document.getElementById('header-track-name');
+      if (nowPlayingEl) nowPlayingEl.textContent = 'Main Theme (main.mp3)';
+      if (headerTrackEl) headerTrackEl.textContent = 'Main Theme';
+      renderPlaylistPills();
+
+      const audioEl = document.getElementById('repo-music-player');
+      const src = resolveRepoAudioSrc('main.mp3');
+      if (!src) return;
+      if (audioEl.getAttribute('data-current-src') === src && isAudioPlaying) return;
+      audioEl.setAttribute('data-current-src', src);
+      audioEl.src = src;
+      audioEl.load();
+      audioEl.play().then(() => {
+        isAudioPlaying = true;
+        updatePlayerUI();
+      }).catch(err => {
+        console.warn('Audio awaiting user interaction or file missing:', src, err);
+        isAudioPlaying = false;
+        updatePlayerUI();
+      });
+    }
+
+    function playEventRepoMusic(evId, manual = false) {
+      if (evId === 'main') {
+        playMainMusic(manual);
+        return;
+      }
+      if (manual) {
+        userPausedAudio = false;
+        hasEnteredCeremonies = true;
+      }
       state.activeEventId = evId;
       const ev = state.events.find(e => e.id === evId) || state.events[0];
       const nowPlayingEl = document.getElementById('player-now-playing');
@@ -1500,9 +1598,6 @@
       });
     }
 
-    let ceremonyScrollObserver = null;
-    let userPausedAudio = false;
-
     function togglePlayPauseAudio() {
       const audioEl = document.getElementById('repo-music-player');
       if (isAudioPlaying) {
@@ -1513,7 +1608,11 @@
       } else {
         userPausedAudio = false;
         if (!audioEl.src) {
-          playEventRepoMusic(state.activeEventId || 'sagan');
+          if (state.activeEventId === 'main' || !hasEnteredCeremonies) {
+            playMainMusic(true);
+          } else {
+            playEventRepoMusic(state.activeEventId || 'sagan', true);
+          }
         } else {
           audioEl.play().then(() => { isAudioPlaying = true; updatePlayerUI(); }).catch(() => {});
         }
@@ -1527,12 +1626,17 @@
       lucide.createIcons();
     }
 
+    // ==================== 4. FULL-BLEED ANIMATED CEREMONY REEL (ALL 8 FUNCTIONS) ====================
     function getStrictEventImage(ev) {
       const fallbackGif = EVENT_GIF_MAP[ev.id] || 'Anandkaraj.gif';
       if (ev.imgUrl && ev.imgUrl.trim()) {
         const val = ev.imgUrl.trim();
         if (!/^https?:\/\//i.test(val) && !val.startsWith('data:')) {
-          return val.replace(/\.png$/i, '.gif');
+          const asGif = val.replace(/\.png$/i, '.gif');
+          if (ev.id === 'sehrabandi' && asGif.toLowerCase() === 'ghudchadi.gif') {
+            return 'sehrabandi.gif';
+          }
+          return asGif;
         }
         return val;
       }
@@ -1544,9 +1648,12 @@
       document.getElementById('events-list').innerHTML = filtered.map((ev) => {
         const rawSrc = getStrictEventImage(ev);
         const isVideo = /\.(mp4|webm|mov)(\?.*)?$/i.test(rawSrc);
+        const fallbackAttr = ev.id === 'sehrabandi'
+          ? `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='Sehrabandi.gif';}else if(this.dataset.fb==='1'){this.dataset.fb='2';this.src='ghudchadi.gif';}else{this.style.opacity='0.25';}"`
+          : `onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src=this.getAttribute('src').toLowerCase();}else{this.style.opacity='0.25';}"`;
         const mediaTag = isVideo
           ? `<video src="${rawSrc}" autoplay loop muted playsinline class="cinema-bg-media"></video>`
-          : `<img src="${rawSrc}" alt="${ev.title}" class="cinema-bg-media" onerror="this.style.opacity='0.25';" />`;
+          : `<img src="${rawSrc}" alt="${ev.title}" class="cinema-bg-media" ${fallbackAttr} />`;
 
         return `
           <article data-ev-id="${ev.id}" class="cinema-ceremony-slide">
@@ -1556,6 +1663,7 @@
             </div>
             <canvas class="cinema-fx-canvas" data-particle="${ev.particle || 'star'}"></canvas>
 
+            <!-- Clean Minimalist Ceremony Overlay (No Venue/Dress/Music/Calendar Boxes) -->
             <div class="relative z-10 max-w-4xl w-full mx-auto px-5 sm:px-10 pb-10 pt-4 md:py-14 space-y-3">
               <div class="flex flex-wrap items-center gap-2">
                 <span class="px-3.5 py-1 rounded-full bg-gold text-cosmos text-xs font-bold uppercase tracking-wider shadow">
@@ -1592,6 +1700,9 @@
       initCeremonyAutoMusicObserver();
     }
 
+    let ceremonyScrollObserver = null;
+    let userPausedAudio = false;
+
     function initCeremonyAutoMusicObserver() {
       if (ceremonyScrollObserver) {
         ceremonyScrollObserver.disconnect();
@@ -1601,27 +1712,59 @@
 
       ceremonyScrollObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
-          if (entry.isIntersecting && entry.intersectionRatio >= 0.55) {
+          if (entry.isIntersecting && entry.intersectionRatio >= 0.45) {
             const evId = entry.target.getAttribute('data-ev-id');
-            if (evId && evId !== state.activeEventId && !userPausedAudio) {
-              playEventRepoMusic(evId);
+            if (evId) {
+              hasEnteredCeremonies = true;
+              if (evId !== state.activeEventId && !userPausedAudio) {
+                playEventRepoMusic(evId);
+              }
             }
           }
         });
-      }, { threshold: [0.55] });
+      }, { threshold: [0.45] });
 
       slides.forEach(slide => ceremonyScrollObserver.observe(slide));
     }
 
-    let ceremonyResizeBound = false;
+    function setupInitialMainAudioAutoplay() {
+      playMainMusic();
+      const unlockOnce = () => {
+        if (!isAudioPlaying && !userPausedAudio) {
+          if (!hasEnteredCeremonies || state.activeEventId === 'main') {
+            playMainMusic();
+          } else {
+            playEventRepoMusic(state.activeEventId);
+          }
+        }
+        ['pointerdown', 'touchstart', 'keydown'].forEach(evt =>
+          window.removeEventListener(evt, unlockOnce)
+        );
+      };
+      ['pointerdown', 'touchstart', 'keydown'].forEach(evt =>
+        window.addEventListener(evt, unlockOnce, { passive: true })
+      );
+
+      window.addEventListener('scroll', () => {
+        if (userPausedAudio) return;
+        const firstSlide = document.querySelector('.cinema-ceremony-slide[data-ev-id]');
+        if (!firstSlide) return;
+        const rect = firstSlide.getBoundingClientRect();
+        if (rect.top > window.innerHeight * 0.65 && hasEnteredCeremonies) {
+          hasEnteredCeremonies = false;
+          if (state.activeEventId !== 'main') {
+            playMainMusic();
+          }
+        }
+      }, { passive: true });
+    }
 
     function initCeremonyParticleCanvases() {
-      const canvases = Array.from(document.querySelectorAll('.cinema-fx-canvas'));
-      canvases.forEach(canvas => {
+      document.querySelectorAll('.cinema-fx-canvas').forEach(canvas => {
         const ctx = canvas.getContext('2d');
         const mode = canvas.dataset.particle || 'star';
-        canvas.width = canvas.offsetWidth || window.innerWidth;
-        canvas.height = canvas.offsetHeight || 560;
+        const W = canvas.width = canvas.offsetWidth || window.innerWidth;
+        const H = canvas.height = canvas.offsetHeight || 560;
 
         const paletteMap = {
           rose:     ['rgba(244, 63, 94, 0.78)', 'rgba(251, 113, 133, 0.72)', 'rgba(248, 232, 184, 0.75)'],
@@ -1634,8 +1777,8 @@
         const colors = paletteMap[mode] || paletteMap.star;
 
         const particles = Array.from({ length: 28 }, () => ({
-          x: Math.random() * canvas.width,
-          y: Math.random() * canvas.height,
+          x: Math.random() * W,
+          y: Math.random() * H,
           vx: -0.4 + Math.random() * 0.8,
           vy: (mode === 'sparkle' || mode === 'star') ? -(0.3 + Math.random() * 0.6) : (0.5 + Math.random() * 1.1),
           size: 3 + Math.random() * 5,
@@ -1646,8 +1789,6 @@
 
         function tick() {
           if (!document.body.contains(canvas)) return;
-          const W = canvas.width;
-          const H = canvas.height;
           ctx.clearRect(0, 0, W, H);
           particles.forEach(p => {
             p.x += p.vx;
@@ -1673,16 +1814,6 @@
         }
         tick();
       });
-
-      if (!ceremonyResizeBound) {
-        ceremonyResizeBound = true;
-        window.addEventListener('resize', () => {
-          document.querySelectorAll('.cinema-fx-canvas').forEach(c => {
-            c.width = c.offsetWidth || window.innerWidth;
-            c.height = c.offsetHeight || 560;
-          });
-        }, { passive: true });
-      }
     }
 
     function filterEvents(filter) {
@@ -1696,6 +1827,7 @@
       renderEvents(filter);
     }
 
+    // ==================== 5. VENUES, POLAROIDS, BLESSINGS, RSVP & ADMIN ====================
     function renderVenuesSection(idx = 0) {
       if (!state.venues.length) return;
       state.activeVenueIdx = Math.min(idx, state.venues.length - 1);
@@ -1904,6 +2036,11 @@
       triggerDownload(['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT','DTSTART:20270403T073000Z','DTEND:20270404T180000Z',`SUMMARY:${state.settings.coupleHeading} Wedding Celebrations`,`LOCATION:${state.settings.cityLabel}`,'END:VEVENT','END:VCALENDAR'].join('\r\n'), 'Bhanupreet-Garvita-Wedding.ics', 'text/calendar');
     }
 
+    function downloadSingleICS(title, dateStr, venue) {
+      const isDay2 = dateStr.includes('4th April') || dateStr.includes('April 4');
+      triggerDownload(['BEGIN:VCALENDAR','VERSION:2.0','BEGIN:VEVENT',`DTSTART:${isDay2?'20270404T073000Z':'20270403T073000Z'}`,`DTEND:${isDay2?'20270404T113000Z':'20270403T123000Z'}`,`SUMMARY:${title} - ${state.settings.coupleHeading}`,`LOCATION:${venue}`,'END:VEVENT','END:VCALENDAR'].join('\r\n'), `${title.replace(/\s+/g, '-')}.ics`, 'text/calendar');
+    }
+
     function triggerDownload(content, filename, mime) {
       const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([content], { type: mime })); a.download = filename; a.click();
     }
@@ -1925,6 +2062,7 @@
       document.getElementById('shagun-modal').classList.remove('hidden');
     }
 
+    // ==================== CLOUD ADMIN LOGIC ====================
     function unlockAdmin() {
       const activePin = (state.settings.adminPin || '5238').trim();
       if (document.getElementById('admin-pin-input').value.trim() === activePin) {
@@ -1955,7 +2093,7 @@
           <td class="py-2.5 pr-3 text-parchment/85">${r.hotel}</td>
           <td class="py-2.5 pr-3 flex items-center gap-1.5">
             <button onclick="toggleCheckIn(${idx})" class="px-2.5 py-1 rounded-full text-[11px] font-bold ${r.checkedIn ? 'bg-emerald-600 text-white' : 'bg-amber-400 text-cosmos'}">${r.checkedIn ? '✓ Checked In' : 'Mark Entry'}</button>
-            <button onclick="deleteGuest(${idx})" class="px-2.5 py-1 rounded-full text-[11px] bg-rose-600/80 text-white font-bold">✕</button>
+            <button onclick="deleteGuest(${idx})" class="px-2 py-1 rounded-full text-[11px] bg-rose-600/80 text-white font-bold">✕</button>
           </td>
         </tr>
       `).join('');
@@ -2085,9 +2223,9 @@
     }
 
     function resetDefaultSchedule() {
-      if (!confirm('Reset all 8 functions back to your exact April 3 & April 4 schedule, GIF filenames, and MP3 filenames?')) return;
+      if (!confirm('Reset all 8 functions back to your exact April 3 & April 4 schedule, image filenames, and MP3 filenames?')) return;
       state.events = JSON.parse(JSON.stringify(DEFAULT_EVENTS));
-      localStorage.setItem('bg27_events_v6', JSON.stringify(state.events));
+      localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
       renderAdminEventsEditor();
       applyAllContent();
     }
@@ -2137,11 +2275,11 @@
         adminPin: document.getElementById('cfg-admin-pin').value.trim() || '5238'
       };
 
-      document.querySelectorAll('[data-ev-idx]').forEach(el => { const i = Number(el.dataset.evIdx); if (state.events[i]) { state.events[i][el.dataset.evKey] = el.value; state.events[i].schemaVersion = 6; } });
+      document.querySelectorAll('[data-ev-idx]').forEach(el => { const i = Number(el.dataset.evIdx); if (state.events[i]) { state.events[i][el.dataset.evKey] = el.value; state.events[i].schemaVersion = 7; } });
       document.querySelectorAll('[data-vn-idx]').forEach(el => { const i = Number(el.dataset.vnIdx); if (state.venues[i]) state.venues[i][el.dataset.vnKey] = el.value; });
 
       localStorage.setItem('bg27_settings_v5', JSON.stringify(state.settings));
-      localStorage.setItem('bg27_events_v6', JSON.stringify(state.events));
+      localStorage.setItem('bg27_events_v7', JSON.stringify(state.events));
       localStorage.setItem('bg27_venues', JSON.stringify(state.venues));
       applyAllContent();
 
@@ -2164,6 +2302,7 @@
       renderPhotoWall();
       renderBlessings();
       renderPlaylistPills();
+      setupInitialMainAudioAutoplay();
       initCloud();
     });
   </script>
